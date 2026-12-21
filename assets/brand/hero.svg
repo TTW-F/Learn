@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Learn">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070B14"/><stop offset="1" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14B8A6"/><stop offset="1" stop-color="#84CC16"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity="0.55"/><stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#84CC16" stop-opacity="0.45"/><stop offset="1" stop-color="#84CC16" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14B8A6"/><stop offset="1" stop-color="#84CC16"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="underline" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity="0.9"/><stop offset="0.55" stop-color="#84CC16" stop-opacity="0.5"/><stop offset="1" stop-color="#84CC16" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="300" rx="0" fill="url(#bg)"/>
+  <rect width="1280" height="300" fill="url(#grid)"/>
+  <circle cx="1120" cy="40" r="300" fill="url(#glow1)"/>
+  <circle cx="860" cy="300" r="260" fill="url(#glow2)"/>
+  <circle cx="1090" cy="150" r="176" fill="none" stroke="url(#ring)" stroke-opacity="0.30" stroke-width="1.5" stroke-dasharray="4 9"/>
+  <circle cx="1090" cy="150" r="132" fill="none" stroke="url(#ring)" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="1090" cy="150" r="96" fill="url(#glow2)" opacity="0.55"/>
+  <text x="1090" y="196" text-anchor="middle" font-size="150" font-weight="800" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif"
+        fill="none" stroke="url(#ring)" stroke-opacity="0.55" stroke-width="2">学</text>
+  <text x="1090" y="196" text-anchor="middle" font-size="150" font-weight="800" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif"
+        fill="#14B8A6" fill-opacity="0.10">学</text>
+  <!-- 品牌标记 -->
+  <rect x="64" y="46" width="40" height="40" rx="11" fill="url(#accent)"/>
+  <path d="M76 58 L76 74 L92 74" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="90" cy="59" r="4.5" fill="#FFFFFF"/>
+  <text x="118" y="73" font-size="19" font-weight="700" letter-spacing="3.2" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,monospace" fill="#94A3B8">NOOBTY · OPEN SOURCE</text>
+  <!-- 标题与副标题 -->
+  <text x="64" y="152" font-size="58" font-weight="800" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" fill="#F8FAFC" letter-spacing="0.5">Learn</text>
+  <rect x="64" y="168" width="480" height="5" rx="2.5" fill="url(#underline)"/>
+  <text x="64" y="212" font-size="23" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif" fill="#94A3B8">从 Python 小练习到全栈学生管理系统 · 学习代码存档</text>
+  <g transform="translate(64,244)">
+    <g transform="translate(0.0,0)"><rect width="133.0" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="66.5" y="22.5" text-anchor="middle" font-size="17" fill="#CBD5E1" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif">Python 入门</text></g><g transform="translate(143.0,0)"><rect width="169.1" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="84.5" y="22.5" text-anchor="middle" font-size="17" fill="#CBD5E1" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif">FastAPI + Vue 3</text></g><g transform="translate(322.1,0)"><rect width="98.0" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/><text x="49.0" y="22.5" text-anchor="middle" font-size="17" fill="#CBD5E1" font-family="'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans SC',system-ui,sans-serif">练习合集</text></g>
+  </g>
+  <!-- 底部渐隐线与右侧刻度 -->
+  <rect x="0" y="292" width="1280" height="8" fill="url(#fade)" opacity="0.35"/>
+  <g stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1">
+    <line x1="1180" y1="264" x2="1216" y2="264"/><line x1="1180" y1="272" x2="1204" y2="272"/><line x1="1180" y1="280" x2="1228" y2="280"/>
+  </g>
+  <text x="1216" y="52" text-anchor="end" font-size="15" font-family="'JetBrains Mono','Cascadia Code','SFMono-Regular',Consolas,monospace" fill="#64748B" letter-spacing="2">LEARNING LOG</text>
+</svg>
